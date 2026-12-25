@@ -72,6 +72,14 @@ internal class Program
             Console.WriteLine($"double {price} -> int {whole}");
         }
         #endregion
+        #region Question 7
+        // Given string pagesText = "464";, convert it into an int using the Convert class.
+        {
+            string pagesText = "464";
+            int pages = Convert.ToInt32(pagesText);
+            Console.WriteLine($"\"{pagesText}\" -> {pages} ({pages.GetType().Name})");
+        }
+        #endregion
 
     }
 }
