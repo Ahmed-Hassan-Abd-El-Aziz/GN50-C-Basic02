@@ -60,6 +60,16 @@ internal class Program
         }
         #endregion
 
+        #region Question 5
+        // Write code that divides 10 by 0 inside a try block, catches the exception, prints "Cannot
+        // divide by zero", and then prints "Done" in a finally block.
+        {
+            int pages = 300;
+            double asDouble = pages;             // implicit, widening conversion
+            Console.WriteLine($"int {pages} -> double {asDouble}");
+        }
+        #endregion
+
 
     }
 }
