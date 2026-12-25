@@ -39,6 +39,27 @@ internal class Program
         }
         #endregion
 
+        #region Question 4
+        // Look at the line below. Is it a compile-time error, a runtime error, or a logical error?
+        // Fix it. int pages = "464";
+        {
+            try
+            {
+                int zero = 0;
+                int result = 10 / zero;          // DivideByZeroException
+                Console.WriteLine(result);       // never reached
+            }
+            catch (DivideByZeroException)
+            {
+                Console.WriteLine("Cannot divide by zero");
+            }
+            finally
+            {
+                Console.WriteLine("Done");
+            }
+        }
+        #endregion
+
 
     }
 }
