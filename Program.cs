@@ -103,6 +103,17 @@ internal class Program
         }
         #endregion
 
+        #region Question 9
+        // Given string yearText = "2023";, convert it using int.Parse(). Then given string badText
+        // = "abc";, use int.TryParse() to safely try converting it, and print "Invalid number" if
+        // it fails.
+        {
+            int pages = 464;
+            string text = pages.ToString();
+            Console.WriteLine($"value: {text}, type: {text.GetType()}");
+        }
+        #endregion
+
 
     }
 }
