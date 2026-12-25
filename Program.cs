@@ -154,6 +154,19 @@ internal class Program
         }
         #endregion
 
+        #region Question 14
+        // Using title from the previous question, use ?? to print "Untitled" if title is null. Then
+        // use ??= to assign title the value "Untitled" only if it's still null.
+        {
+            string? title = null;
+            Console.WriteLine($"title ?? \"Untitled\" -> {title ?? "Untitled"}");
+            title ??= "Untitled";                // assigns only because it is still null
+            Console.WriteLine($"after ??= -> {title}");
+            title ??= "Never used";              // already has a value, so nothing changes
+            Console.WriteLine($"after second ??= -> {title}");
+        }
+        #endregion
+
 
     }
 }
