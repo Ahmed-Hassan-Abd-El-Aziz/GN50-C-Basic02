@@ -114,6 +114,18 @@ internal class Program
         }
         #endregion
 
+        #region Question 10
+        // Given int pages = 464;, convert it into a string using ToString() and print its type
+        // using GetType() to prove it's now a string. 1 Declare int copies = 100;. Box it into an
+        // object variable, then unbox it back into a new int variable, and print both.
+        {
+            int copies = 100;
+            object boxed = copies;               // boxing: value copied to the heap
+            int unboxed = (int)boxed;            // unboxing: value copied back
+            Console.WriteLine($"original {copies}, boxed {boxed}, unboxed {unboxed}");
+        }
+        #endregion
+
 
     }
 }
