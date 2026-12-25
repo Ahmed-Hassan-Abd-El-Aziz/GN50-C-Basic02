@@ -124,6 +124,13 @@ internal class Program
             Console.WriteLine($"HasValue: {year.HasValue}, Value: {year.Value}");
         }
         #endregion
+        #region Question 12
+        // Declare a string? reviewer = null;. Print whether it is null.
+        {
+            string? reviewer = null;
+            Console.WriteLine($"reviewer is null: {reviewer is null}");
+        }
+        #endregion
 
     }
 }
