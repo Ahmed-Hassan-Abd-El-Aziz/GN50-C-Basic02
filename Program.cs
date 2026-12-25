@@ -95,6 +95,15 @@ internal class Program
                 Console.WriteLine($"Invalid number (TryParse returned false for \"{badText}\")");
         }
         #endregion
+        #region Question 9
+        // Given int pages = 464;, convert it into a string using ToString() and print its type using
+        // GetType() to prove it's now a string.
+        {
+            int pages = 464;
+            string text = pages.ToString();
+            Console.WriteLine($"value: {text}, type: {text.GetType()}");
+        }
+        #endregion
 
     }
 }
