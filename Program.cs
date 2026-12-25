@@ -70,6 +70,15 @@ internal class Program
         }
         #endregion
 
+        #region Question 6
+        // Declare an int pages = 300; then store it in a double variable without using a cast.
+        {
+            double price = 49.99;
+            int whole = (int)price;              // truncates, does not round
+            Console.WriteLine($"double {price} -> int {whole}");
+        }
+        #endregion
+
 
     }
 }
