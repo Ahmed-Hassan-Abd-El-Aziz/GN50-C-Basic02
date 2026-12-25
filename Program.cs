@@ -26,6 +26,16 @@ internal class Program
             Console.WriteLine($"GetType()    : {book.GetType()}");
         }
         #endregion
+        #region Question 3
+        // Look at the line below. Is it a compile-time error, a runtime error, or a logical error? Fix it.
+        // int pages = "464";
+        {
+            Console.WriteLine("int pages = \"464\";  -> compile-time error (string is not an int).");
+            // Console.WriteLine(int pages = "464"); // does not compile, that is the point
+            int pages = 464;                     // fix: use a real integer literal
+            Console.WriteLine($"Fixed: int pages = {pages};");
+        }
+        #endregion
 
     }
 }
