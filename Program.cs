@@ -79,6 +79,15 @@ internal class Program
         }
         #endregion
 
+        #region Question 7
+        // Declare a double price = 49.99; then convert it into an int using a cast.
+        {
+            string pagesText = "464";
+            int pages = Convert.ToInt32(pagesText);
+            Console.WriteLine($"\"{pagesText}\" -> {pages} ({pages.GetType().Name})");
+        }
+        #endregion
+
 
     }
 }
