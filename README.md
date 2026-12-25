@@ -1,5 +1,13 @@
 # GN50-C#Basic02
 
+## Source
+
+Session 02 Assignment (course Drive)
+
+## What this assignment covers
+
+Fifteen questions on the Book theme: a Book class and an object variable, the four universal members of object, compile-time versus runtime errors, try/catch/finally, implicit and explicit conversion, Convert, Parse and TryParse, ToString and GetType, boxing and unboxing, nullable value and reference types, the null-conditional and null-coalescing operators, and the null-forgiving operator.
+
 **The answers are on the `Assignment` branch.** `main` holds the project scaffolding only;
 the pull request from `Assignment` into `Dev` is where the review happens.
 
