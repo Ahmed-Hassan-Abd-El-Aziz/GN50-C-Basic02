@@ -151,6 +151,15 @@ internal class Program
             Console.WriteLine($"after second ??= -> {title}");
         }
         #endregion
+        #region Question 15
+        // Given string? name = "Ahmed"; (you are sure it's not null here), assign it to a non-nullable
+        // string confirmedName using the ! operator.
+        {
+            string? name = "Ahmed";
+            string confirmedName = name!;        // we are sure it is not null here
+            Console.WriteLine($"confirmedName length: {confirmedName.Length}");
+        }
+        #endregion
 
     }
 }
