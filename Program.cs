@@ -114,6 +114,16 @@ internal class Program
             Console.WriteLine($"original {copies}, boxed {boxed}, unboxed {unboxed}");
         }
         #endregion
+        #region Question 11
+        // Declare an int? year = null;. Print whether it has a value, then assign it 2023 and print its
+        // value.
+        {
+            int? year = null;
+            Console.WriteLine($"HasValue: {year.HasValue}");
+            year = 2023;
+            Console.WriteLine($"HasValue: {year.HasValue}, Value: {year.Value}");
+        }
+        #endregion
 
     }
 }
