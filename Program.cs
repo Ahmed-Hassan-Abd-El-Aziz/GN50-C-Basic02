@@ -16,6 +16,18 @@ internal class Program
         }
         #endregion
 
+        #region Question 2
+        // Create a Book class with a Title (string) and Pages (int). Create a Book object and store
+        // it in a variable of type object. Print it.
+        {
+            var book = new Book("Clean Code", 464);
+            Console.WriteLine($"ToString()   : {book}");
+            Console.WriteLine($"Equals(self) : {book.Equals(book)}");
+            Console.WriteLine($"GetHashCode(): {book.GetHashCode()}");
+            Console.WriteLine($"GetType()    : {book.GetType()}");
+        }
+        #endregion
+
 
     }
 }
