@@ -88,6 +88,21 @@ internal class Program
         }
         #endregion
 
+        #region Question 8
+        // Given string pagesText = "464";, convert it into an int using the Convert class.
+        {
+            string yearText = "2023";
+            int year = int.Parse(yearText);
+            Console.WriteLine($"int.Parse(\"{yearText}\") -> {year}");
+
+            string badText = "abc";
+            if (int.TryParse(badText, out int badValue))
+                Console.WriteLine($"Parsed {badValue}");
+            else
+                Console.WriteLine($"Invalid number (TryParse returned false for \"{badText}\")");
+        }
+        #endregion
+
 
     }
 }
