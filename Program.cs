@@ -80,6 +80,21 @@ internal class Program
             Console.WriteLine($"\"{pagesText}\" -> {pages} ({pages.GetType().Name})");
         }
         #endregion
+        #region Question 8
+        // Given string yearText = "2023";, convert it using int.Parse(). Then given string badText =
+        // "abc";, use int.TryParse() to safely try converting it, and print "Invalid number" if it fails.
+        {
+            string yearText = "2023";
+            int year = int.Parse(yearText);
+            Console.WriteLine($"int.Parse(\"{yearText}\") -> {year}");
+
+            string badText = "abc";
+            if (int.TryParse(badText, out int badValue))
+                Console.WriteLine($"Parsed {badValue}");
+            else
+                Console.WriteLine($"Invalid number (TryParse returned false for \"{badText}\")");
+        }
+        #endregion
 
     }
 }
