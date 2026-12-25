@@ -64,6 +64,14 @@ internal class Program
             Console.WriteLine($"int {pages} -> double {asDouble}");
         }
         #endregion
+        #region Question 6
+        // Declare a double price = 49.99; then convert it into an int using a cast.
+        {
+            double price = 49.99;
+            int whole = (int)price;              // truncates, does not round
+            Console.WriteLine($"double {price} -> int {whole}");
+        }
+        #endregion
 
     }
 }
