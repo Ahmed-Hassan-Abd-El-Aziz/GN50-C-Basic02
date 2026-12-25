@@ -36,6 +36,26 @@ internal class Program
             Console.WriteLine($"Fixed: int pages = {pages};");
         }
         #endregion
+        #region Question 4
+        // Write code that divides 10 by 0 inside a try block, catches the exception, prints "Cannot divide
+        // by zero", and then prints "Done" in a finally block.
+        {
+            try
+            {
+                int zero = 0;
+                int result = 10 / zero;          // DivideByZeroException
+                Console.WriteLine(result);       // never reached
+            }
+            catch (DivideByZeroException)
+            {
+                Console.WriteLine("Cannot divide by zero");
+            }
+            finally
+            {
+                Console.WriteLine("Done");
+            }
+        }
+        #endregion
 
     }
 }
