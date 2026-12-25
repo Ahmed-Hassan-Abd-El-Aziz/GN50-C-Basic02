@@ -28,6 +28,17 @@ internal class Program
         }
         #endregion
 
+        #region Question 3
+        // Using the Book class above, print the result of calling ToString(), Equals() (compare
+        // book with itself), GetHashCode(), and GetType() on book.
+        {
+            Console.WriteLine("int pages = \"464\";  -> compile-time error (string is not an int).");
+            // Console.WriteLine(int pages = "464"); // does not compile, that is the point
+            int pages = 464;                     // fix: use a real integer literal
+            Console.WriteLine($"Fixed: int pages = {pages};");
+        }
+        #endregion
+
 
     }
 }
