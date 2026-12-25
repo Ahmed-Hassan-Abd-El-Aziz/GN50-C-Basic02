@@ -15,6 +15,17 @@ internal class Program
             Console.WriteLine($"Runtime type: {boxed.GetType().Name}");
         }
         #endregion
+        #region Question 2
+        // Using the Book class above, print the result of calling ToString(), Equals() (compare book with
+        // itself), GetHashCode(), and GetType() on book.
+        {
+            var book = new Book("Clean Code", 464);
+            Console.WriteLine($"ToString()   : {book}");
+            Console.WriteLine($"Equals(self) : {book.Equals(book)}");
+            Console.WriteLine($"GetHashCode(): {book.GetHashCode()}");
+            Console.WriteLine($"GetType()    : {book.GetType()}");
+        }
+        #endregion
 
     }
 }
