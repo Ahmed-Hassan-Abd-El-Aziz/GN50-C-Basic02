@@ -104,6 +104,16 @@ internal class Program
             Console.WriteLine($"value: {text}, type: {text.GetType()}");
         }
         #endregion
+        #region Question 10
+        // Declare int copies = 100;. Box it into an object variable, then unbox it back into a new int
+        // variable, and print both.
+        {
+            int copies = 100;
+            object boxed = copies;               // boxing: value copied to the heap
+            int unboxed = (int)boxed;            // unboxing: value copied back
+            Console.WriteLine($"original {copies}, boxed {boxed}, unboxed {unboxed}");
+        }
+        #endregion
 
     }
 }
