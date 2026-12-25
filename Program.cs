@@ -56,6 +56,14 @@ internal class Program
             }
         }
         #endregion
+        #region Question 5
+        // Declare an int pages = 300; then store it in a double variable without using a cast.
+        {
+            int pages = 300;
+            double asDouble = pages;             // implicit, widening conversion
+            Console.WriteLine($"int {pages} -> double {asDouble}");
+        }
+        #endregion
 
     }
 }
